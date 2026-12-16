@@ -1,0 +1,6 @@
+{
+  "name": "隨行清單 CarryOn",
+  "description": "GPS 地點隨身提醒與攜帶清單管理應用，到達或出門前自動提醒攜帶物品與同步備忘錄。",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

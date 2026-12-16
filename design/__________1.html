@@ -1,0 +1,797 @@
+<!DOCTYPE html><html lang="zh-Hant"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>所有地點與清單總覽 — 隨行清單 CarryOn</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="1646956841435f14===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'light-primary': '#903F00',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#B45309',
+        'light-on-primary-container': '#FFF1EB',
+        'light-secondary': '#006A63',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#99EFE5',
+        'light-on-secondary-container': '#006F67',
+        'light-tertiary': '#005998',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#0072C0',
+        'light-on-tertiary-container': '#EEF3FF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FBF9F3',
+        'light-on-background': '#1B1C19',
+        'light-surface': '#FBF9F3',
+        'light-surface-dim': '#DBDAD4',
+        'light-surface-bright': '#FBF9F3',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F5F3EE',
+        'light-surface-container': '#F0EEE8',
+        'light-surface-container-high': '#EAE8E2',
+        'light-surface-container-highest': '#E4E2DD',
+        'light-on-surface': '#1B1C19',
+        'light-surface-variant': '#FADDCE',
+        'light-on-surface-variant': '#564338',
+        'light-outline': '#897267',
+        'light-outline-variant': '#DDC1B3',
+        'light-inverse-surface': '#30312D',
+        'light-inverse-on-surface': '#F2F1EB',
+        'light-inverse-primary': '#FFB68E',
+        'dark-primary': '#FFB68E',
+        'dark-on-primary': '#532200',
+        'dark-primary-container': '#B45309',
+        'dark-on-primary-container': '#FFF1EB',
+        'dark-secondary': '#80D5CB',
+        'dark-on-secondary': '#003733',
+        'dark-secondary-container': '#007068',
+        'dark-on-secondary-container': '#9AF0E5',
+        'dark-tertiary': '#9FCAFF',
+        'dark-on-tertiary': '#003259',
+        'dark-tertiary-container': '#0072C0',
+        'dark-on-tertiary-container': '#EEF3FF',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#131411',
+        'dark-on-background': '#E4E2DD',
+        'dark-surface': '#131411',
+        'dark-surface-dim': '#131411',
+        'dark-surface-bright': '#393936',
+        'dark-surface-container-lowest': '#0E0F0B',
+        'dark-surface-container-low': '#1B1C19',
+        'dark-surface-container': '#1F201C',
+        'dark-surface-container-high': '#2A2A27',
+        'dark-surface-container-highest': '#343531',
+        'dark-on-surface': '#E4E2DD',
+        'dark-surface-variant': '#564338',
+        'dark-on-surface-variant': '#DDC1B3',
+        'dark-outline': '#A48C7F',
+        'dark-outline-variant': '#564338',
+        'dark-inverse-surface': '#E4E2DD',
+        'dark-inverse-on-surface': '#30312D',
+        'dark-inverse-primary': '#9B4500',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '28px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Outfit"', 'sans-serif'],
+        'headline': ['"Noto Sans TC"', 'sans-serif'],
+        'title': ['"Noto Sans TC"', 'sans-serif'],
+        'body': ['"Noto Sans TC"', 'sans-serif'],
+        'label': ['"Noto Sans TC"', 'sans-serif'],
+        'mono': ['"Space Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '19px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;600;700&amp;family=Outfit:wght@600;700&amp;family=Space+Mono:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen max-w-md mx-auto bg-light-surface flex flex-col">
+
+    <!-- Top Header -->
+    <header class="sticky top-0 z-20 bg-light-surface border-b border-light-outline-variant px-page-margin py-gutter-md flex items-center justify-between gap-gutter-sm">
+      <div class="flex items-center gap-gutter-sm">
+        <div class="w-9 h-9 rounded bg-light-primary text-light-on-primary flex items-center justify-center">
+          <span class="material-symbols-outlined text-headline-md" aria-hidden="true">luggage</span>
+        </div>
+        <div>
+          <h1 class="font-display text-display-lg-mobile text-light-on-surface leading-none" data-design-text-token="display-lg-mobile">隨行清單</h1>
+          <p class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">GPS 地點隨身提醒</p>
+        </div>
+      </div>
+
+      <div class="flex items-center gap-gutter-sm">
+        <!-- COMPONENT: button-icon -->
+        <button id="gps-refresh-btn" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="重新偵測 GPS 定位" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant hover:bg-light-surface-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary transition-colors duration-state-change ease-state-change">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">my_location</span>
+        </button>
+
+        <!-- COMPONENT: button-with-icon -->
+        <a id="open-add-location-btn" href="../add-location/AddLocation.html" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-xs h-10 px-gutter-md rounded-full bg-light-primary text-light-on-primary hover:bg-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary transition-colors duration-state-change ease-state-change">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">add_location_alt</span>
+          <span class="font-label text-label-lg whitespace-nowrap" data-design-text-token="label-lg">新增地點</span>
+        </a>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 px-page-margin py-gutter-lg pb-24 flex flex-col gap-gutter-xl">
+
+      <div id="tab-panel-locations" class="flex flex-col gap-gutter-xl">
+      <!-- Quick Location Switcher Strip -->
+      <section aria-label="快速切換地點" class="flex flex-col gap-gutter-sm">
+        <div class="flex items-center justify-between gap-gutter-sm">
+          <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">快速切換或模擬定位</span>
+          <div class="flex items-center gap-gutter-sm">
+            <span id="gps-status-text" class="font-mono text-mono-sm text-light-secondary tabular-nums" data-design-text-token="mono-sm">GPS 訊號良好</span>
+            <a href="../arrival-notification/ArrivalNotification.html" class="font-label text-label-md text-light-primary hover:underline whitespace-nowrap" data-design-text-token="label-md">通知預覽</a>
+          </div>
+        </div>
+        <div id="quick-switcher-row" class="flex items-center gap-gutter-sm overflow-x-auto no-scrollbar pb-gutter-xs">
+          <!-- Populated by JS -->
+        </div>
+      </section>
+
+      <!-- Active Location Spotlight Card -->
+      <section aria-label="目前焦點地點清單">
+        <!-- COMPONENT: card-elevated -->
+        <article id="spotlight-card" data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest border-2 border-light-primary rounded p-gutter-lg flex flex-col gap-gutter-md">
+          <header class="flex items-start justify-between gap-gutter-sm">
+            <div class="flex items-start gap-gutter-md">
+              <div id="spotlight-icon-box" class="w-11 h-11 rounded bg-light-surface-variant text-light-on-surface-variant flex items-center justify-center shrink-0">
+                <span id="spotlight-icon" class="material-symbols-outlined text-headline-md" aria-hidden="true">school</span>
+              </div>
+              <div class="flex flex-col gap-gutter-xs">
+                <div class="flex items-center gap-gutter-sm flex-wrap">
+                  <h2 id="spotlight-title" class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">學校</h2>
+                  <span id="spotlight-gps-badge" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-light-primary text-light-on-primary font-label text-label-md" data-design-text-token="label-md">
+                    <span class="material-symbols-outlined text-body-sm" aria-hidden="true">near_me</span>
+                    <span>目前位置</span>
+                  </span>
+                </div>
+                <p id="spotlight-meta" class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">GPS 已定位 · 距 12m</p>
+              </div>
+            </div>
+
+            <!-- COMPONENT: chip-with-icon -->
+            <button id="spotlight-trigger-btn" data-component-id="chip-with-icon" data-component-type="chip" data-component-variant="with-icon" type="button" title="點擊切換提醒時機" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container hover:opacity-90 transition-opacity duration-state-change ease-state-change shrink-0">
+              <span class="material-symbols-outlined text-body-sm" aria-hidden="true">notifications_active</span>
+              <span id="spotlight-trigger-label" class="font-label text-label-md whitespace-nowrap" data-design-text-token="label-md">到達提醒</span>
+            </button>
+          </header>
+
+          <!-- Progress Row -->
+          <div class="flex flex-col gap-gutter-xs">
+            <div class="flex items-center justify-between">
+              <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">攜帶準備進度</span>
+              <span id="spotlight-progress-text" class="font-mono text-mono-sm text-light-primary tabular-nums" data-design-text-token="mono-sm">2/3 已備妥</span>
+            </div>
+            <div class="w-full h-2 rounded-full bg-light-surface-container-high overflow-hidden">
+              <div id="spotlight-progress-bar" class="h-full bg-light-secondary rounded-full transition-colors duration-state-change" style="width: 66%;"></div>
+            </div>
+          </div>
+
+          <!-- Checklist Items -->
+          <!-- COMPONENT: checkbox-group -->
+          <fieldset id="spotlight-checklist" aria-label="攜帶物品清單" data-component-id="checkbox-group" data-component-type="checkbox" data-component-variant="group" class="flex flex-col gap-gutter-sm pt-gutter-xs">
+            <!-- Populated by JS -->
+          </fieldset>
+
+          <!-- Inline Quick Add Item -->
+          <form id="quick-add-item-form" class="pt-gutter-md border-t border-light-outline-variant flex items-center gap-gutter-sm">
+            <label for="quick-add-item-input" class="sr-only">新增物品名稱</label>
+            <input id="quick-add-item-input" type="text" placeholder="輸入要補充的物品（如：雨傘）" class="flex-1 min-w-0 rounded-sm border border-light-outline-variant bg-light-surface text-light-on-surface font-body text-body-md px-gutter-md py-gutter-sm placeholder:text-light-outline focus:border-light-primary focus:ring-light-primary">
+            <button type="submit" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-full bg-light-surface-container-low text-light-primary border border-light-outline-variant hover:bg-light-surface-container font-label text-label-md whitespace-nowrap transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-body-md" aria-hidden="true">add</span>
+              <span data-design-text-token="label-md">新增物品</span>
+            </button>
+          </form>
+        </article>
+      </section>
+
+      <!-- All Saved Locations Section -->
+      <section aria-label="所有已儲存地點" class="flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between gap-gutter-sm">
+          <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">所有地點</h2>
+          <span id="location-count-label" class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">4 個地點</span>
+        </div>
+
+        <!-- Filter Chips -->
+        <div id="filter-chips-row" class="flex items-center gap-gutter-sm flex-wrap">
+          <button data-filter="all" data-component-id="chip-filter-selected" data-component-type="chip" data-component-variant="filter" aria-pressed="true" type="button" class="filter-chip inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-primary text-light-on-primary transition-colors duration-state-change ease-state-change">
+            <span class="font-label text-label-md" data-design-text-token="label-md">全部</span>
+          </button>
+          <button data-filter="gps" data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" aria-pressed="false" type="button" class="filter-chip inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-lowest text-light-on-surface-variant border border-light-outline-variant hover:bg-light-surface-container transition-colors duration-state-change ease-state-change">
+            <span class="font-label text-label-md" data-design-text-token="label-md">已啟用 GPS</span>
+          </button>
+          <button data-filter="frequent" data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" aria-pressed="false" type="button" class="filter-chip inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-lowest text-light-on-surface-variant border border-light-outline-variant hover:bg-light-surface-container transition-colors duration-state-change ease-state-change">
+            <span class="font-label text-label-md" data-design-text-token="label-md">常去地點</span>
+          </button>
+        </div>
+
+        <!-- Location Cards Stack -->
+        <div id="locations-list" class="grid grid-cols-1 gap-gutter-md">
+          <!-- Populated by JS -->
+        </div>
+      </section>
+      </div>
+
+      <!-- Memos Tab Panel -->
+      <div id="tab-panel-memos" class="hidden flex-col gap-gutter-lg">
+        <div class="flex items-center justify-between gap-gutter-sm">
+          <div>
+            <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">隨行備忘錄</h2>
+            <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">可綁定地點，到達時一併提醒</p>
+          </div>
+          <a href="../add-memo/AddMemo.html" class="inline-flex items-center gap-gutter-xs h-9 px-gutter-md rounded-full bg-light-primary text-light-on-primary hover:bg-light-primary-container font-label text-label-md whitespace-nowrap transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-body-md" aria-hidden="true">add</span>
+            <span data-design-text-token="label-md">新增備忘</span>
+          </a>
+        </div>
+
+        <div class="flex flex-col gap-gutter-md">
+          <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded p-gutter-lg flex flex-col gap-gutter-sm">
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">期中實驗報告與還書</h3>
+              <span class="px-gutter-sm py-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-md whitespace-nowrap" data-design-text-token="label-md">學校</span>
+            </div>
+            <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">下午兩點前要交實驗報告給助教，離開前順便去總圖還兩本書。</p>
+            <div class="flex items-center justify-between pt-gutter-xs">
+              <span class="font-label text-label-md text-light-primary" data-design-text-token="label-md">重要 · 到達時同步通知</span>
+              <span class="font-mono text-mono-sm text-light-outline tabular-nums" data-design-text-token="mono-sm">僅本次</span>
+            </div>
+          </article>
+
+          <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded p-gutter-lg flex flex-col gap-gutter-sm">
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">運動後補充乳清</h3>
+              <span class="px-gutter-sm py-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-md whitespace-nowrap" data-design-text-token="label-md">健身房</span>
+            </div>
+            <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">記得檢查置物櫃鑰匙，練完順路買無糖豆漿。</p>
+            <div class="flex items-center justify-between pt-gutter-xs">
+              <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">臨時補充</span>
+              <span class="font-mono text-mono-sm text-light-outline tabular-nums" data-design-text-token="mono-sm">每次到達</span>
+            </div>
+          </article>
+        </div>
+      </div>
+
+    </main>
+
+    <!-- Bottom Navigation Bar -->
+    <nav aria-label="主導覽列" class="fixed bottom-0 left-1/2 -translate-x-1/2 w-full max-w-md z-20 bg-light-surface-container-lowest border-t border-light-outline-variant px-page-margin py-gutter-sm grid grid-cols-2 gap-gutter-sm">
+      <button id="nav-tab-locations" type="button" aria-current="page" class="flex items-center justify-center gap-gutter-xs py-gutter-sm rounded-full bg-light-primary text-light-on-primary font-label text-label-md transition-colors duration-state-change">
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">location_on</span>
+        <span data-design-text-token="label-md">地點清單</span>
+      </button>
+      <button id="nav-tab-memos" type="button" class="flex items-center justify-center gap-gutter-xs py-gutter-sm rounded-full bg-light-surface-container-low text-light-on-surface-variant hover:bg-light-surface-container font-label text-label-md transition-colors duration-state-change">
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">sticky_note_2</span>
+        <span data-design-text-token="label-md">備忘錄</span>
+        <span class="px-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container font-mono text-mono-sm tabular-nums" data-design-text-token="mono-sm">2</span>
+      </button>
+    </nav>
+
+    <!-- Add Location Modal -->
+    <div id="add-location-modal" class="hidden fixed inset-0 z-30 bg-light-on-surface/50 flex items-end justify-center p-gutter-md" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <div class="w-full max-w-md bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-xl flex flex-col gap-gutter-lg">
+        <div class="flex items-center justify-between">
+          <h3 id="modal-title" class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">新增自訂地點</h3>
+          <button id="close-modal-btn" type="button" aria-label="關閉視窗" class="w-9 h-9 rounded-full flex items-center justify-center text-light-on-surface-variant hover:bg-light-surface-container">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+          </button>
+        </div>
+
+        <form id="add-location-form" class="flex flex-col gap-gutter-md">
+          <div class="flex flex-col gap-gutter-xs">
+            <label for="new-loc-name" class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">地點名稱</label>
+            <input id="new-loc-name" type="text" required placeholder="例如：圖書館、游泳池" class="rounded-sm border border-light-outline-variant bg-light-surface text-light-on-surface font-body text-body-md px-gutter-md py-gutter-sm focus:border-light-primary focus:ring-light-primary">
+          </div>
+
+          <div class="flex flex-col gap-gutter-xs">
+            <label for="new-loc-trigger" class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">提醒時機</label>
+            <select id="new-loc-trigger" class="rounded-sm border border-light-outline-variant bg-light-surface text-light-on-surface font-body text-body-md px-gutter-md py-gutter-sm focus:border-light-primary focus:ring-light-primary">
+              <option value="到達提醒">到達提醒（GPS 自動偵測）</option>
+              <option value="出門前提醒">出門前提醒（出發前主動確認）</option>
+              <option value="雙重提醒">到達與出門前皆提醒</option>
+            </select>
+          </div>
+
+          <div class="flex flex-col gap-gutter-xs">
+            <label for="new-loc-items" class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">攜帶物品（以頓號或逗號分隔）</label>
+            <input id="new-loc-items" type="text" required placeholder="例如：借書證、水壺、薄外套" class="rounded-sm border border-light-outline-variant bg-light-surface text-light-on-surface font-body text-body-md px-gutter-md py-gutter-sm focus:border-light-primary focus:ring-light-primary">
+          </div>
+
+          <div class="flex items-center justify-end gap-gutter-sm pt-gutter-sm">
+            <button id="cancel-modal-btn" type="button" class="px-gutter-lg py-gutter-sm rounded-full bg-light-surface-container-low text-light-on-surface border border-light-outline-variant font-label text-label-lg">
+              <span data-design-text-token="label-lg">取消</span>
+            </button>
+            <button type="submit" class="px-gutter-lg py-gutter-sm rounded-full bg-light-primary text-light-on-primary hover:bg-light-primary-container font-label text-label-lg">
+              <span data-design-text-token="label-lg">儲存地點</span>
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+
+  </div>
+
+  <script>
+    (function () {
+      const locations = [
+        {
+          id: 'school',
+          name: '學校',
+          icon: 'school',
+          gpsActive: true,
+          isCurrentGps: true,
+          frequent: true,
+          distance: '距 12m',
+          trigger: '到達提醒',
+          items: [
+            { id: 's1', name: '課本', checked: true },
+            { id: 's2', name: '筆記本', checked: true },
+            { id: 's3', name: '學生證', checked: false }
+          ]
+        },
+        {
+          id: 'gym',
+          name: '健身房',
+          icon: 'fitness_center',
+          gpsActive: true,
+          isCurrentGps: false,
+          frequent: true,
+          distance: '距 1.4km',
+          trigger: '出門前提醒',
+          items: [
+            { id: 'g1', name: '運動服', checked: false },
+            { id: 'g2', name: '水壺', checked: true },
+            { id: 'g3', name: '毛巾', checked: false }
+          ]
+        },
+        {
+          id: 'office',
+          name: '公司',
+          icon: 'work',
+          gpsActive: true,
+          isCurrentGps: false,
+          frequent: true,
+          distance: '距 3.2km',
+          trigger: '雙重提醒',
+          items: [
+            { id: 'o1', name: '員工識別證', checked: true },
+            { id: 'o2', name: '筆電充電器', checked: false },
+            { id: 'o3', name: '保溫杯', checked: true }
+          ]
+        },
+        {
+          id: 'cafe',
+          name: '巷口咖啡廳',
+          icon: 'local_cafe',
+          gpsActive: false,
+          isCurrentGps: false,
+          frequent: false,
+          distance: '距 650m',
+          trigger: '出門前提醒',
+          items: [
+            { id: 'c1', name: '降噪耳機', checked: false },
+            { id: 'c2', name: '平板電腦', checked: false },
+            { id: 'c3', name: '行動電源', checked: false }
+          ]
+        }
+      ];
+
+      let activeLocationId = 'school';
+      let activeFilter = 'all';
+
+      const quickSwitcherRow = document.getElementById('quick-switcher-row');
+      const spotlightTitle = document.getElementById('spotlight-title');
+      const spotlightIcon = document.getElementById('spotlight-icon');
+      const spotlightGpsBadge = document.getElementById('spotlight-gps-badge');
+      const spotlightMeta = document.getElementById('spotlight-meta');
+      const spotlightTriggerLabel = document.getElementById('spotlight-trigger-label');
+      const spotlightTriggerBtn = document.getElementById('spotlight-trigger-btn');
+      const spotlightProgressText = document.getElementById('spotlight-progress-text');
+      const spotlightProgressBar = document.getElementById('spotlight-progress-bar');
+      const spotlightChecklist = document.getElementById('spotlight-checklist');
+      const locationsList = document.getElementById('locations-list');
+      const locationCountLabel = document.getElementById('location-count-label');
+      const quickAddForm = document.getElementById('quick-add-item-form');
+      const quickAddInput = document.getElementById('quick-add-item-input');
+      const gpsRefreshBtn = document.getElementById('gps-refresh-btn');
+      const gpsStatusText = document.getElementById('gps-status-text');
+
+      const modal = document.getElementById('add-location-modal');
+      const openModalBtn = document.getElementById('open-add-location-btn');
+      const closeModalBtn = document.getElementById('close-modal-btn');
+      const cancelModalBtn = document.getElementById('cancel-modal-btn');
+      const addLocationForm = document.getElementById('add-location-form');
+
+      function renderQuickSwitcher() {
+        quickSwitcherRow.innerHTML = '';
+        locations.forEach((loc) => {
+          const isSelected = loc.id === activeLocationId;
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          btn.setAttribute('data-component-id', isSelected ? 'chip-filter-selected' : 'chip-action');
+          btn.setAttribute('data-component-type', 'chip');
+          btn.setAttribute('data-component-variant', 'action');
+          btn.className = isSelected
+            ? 'inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-primary text-light-on-primary shrink-0 transition-colors duration-state-change ease-state-change'
+            : 'inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-lowest text-light-on-surface-variant border border-light-outline-variant hover:bg-light-surface-container shrink-0 transition-colors duration-state-change ease-state-change';
+
+          const icon = document.createElement('span');
+          icon.className = 'material-symbols-outlined text-body-sm';
+          icon.setAttribute('aria-hidden', 'true');
+          icon.textContent = loc.isCurrentGps ? 'my_location' : loc.icon;
+
+          const label = document.createElement('span');
+          label.className = 'font-label text-label-md whitespace-nowrap';
+          label.setAttribute('data-design-text-token', 'label-md');
+          label.textContent = loc.name;
+
+          btn.appendChild(icon);
+          btn.appendChild(label);
+          btn.addEventListener('click', () => {
+            activeLocationId = loc.id;
+            renderAll();
+          });
+          quickSwitcherRow.appendChild(btn);
+        });
+      }
+
+      function renderSpotlight() {
+        const loc = locations.find((l) => l.id === activeLocationId) || locations[0];
+        spotlightTitle.textContent = loc.name;
+        spotlightIcon.textContent = loc.icon;
+        spotlightTriggerLabel.textContent = loc.trigger;
+
+        if (loc.isCurrentGps) {
+          spotlightGpsBadge.classList.remove('hidden');
+          spotlightMeta.textContent = `GPS 已定位 · ${loc.distance}`;
+        } else {
+          spotlightGpsBadge.classList.add('hidden');
+          spotlightMeta.textContent = `${loc.gpsActive ? '已啟用 GPS 偵測' : '手動切換預覽'} · ${loc.distance}`;
+        }
+
+        const total = loc.items.length;
+        const done = loc.items.filter((i) => i.checked).length;
+        const pct = total === 0 ? 0 : Math.round((done / total) * 100);
+        spotlightProgressText.textContent = `${done}/${total} 已備妥`;
+        spotlightProgressBar.style.width = `${pct}%`;
+
+        spotlightChecklist.innerHTML = '';
+        loc.items.forEach((item) => {
+          const label = document.createElement('label');
+          label.setAttribute('data-component-id', item.checked ? 'checkbox-checked' : 'checkbox-standard');
+          label.setAttribute('data-component-type', 'checkbox');
+          label.setAttribute('data-component-variant', item.checked ? 'checked' : 'standard');
+          label.className = 'flex items-center justify-between gap-gutter-md p-gutter-sm rounded-sm bg-light-surface-container-low hover:bg-light-surface-container cursor-pointer select-none transition-colors duration-state-change';
+
+          const left = document.createElement('div');
+          left.className = 'flex items-center gap-gutter-md';
+
+          const checkbox = document.createElement('input');
+          checkbox.type = 'checkbox';
+          checkbox.checked = item.checked;
+          checkbox.className = 'w-5 h-5 rounded-sm border-light-outline text-light-secondary focus:ring-light-secondary';
+          checkbox.addEventListener('change', () => {
+            item.checked = checkbox.checked;
+            renderSpotlight();
+            renderLocationsList();
+          });
+
+          const text = document.createElement('span');
+          text.setAttribute('data-design-text-token', 'body-md');
+          text.className = item.checked
+            ? 'font-body text-body-md text-light-on-surface-variant line-through'
+            : 'font-body text-body-md text-light-on-surface';
+          text.textContent = item.name;
+
+          left.appendChild(checkbox);
+          left.appendChild(text);
+
+          const statusTag = document.createElement('span');
+          statusTag.setAttribute('data-design-text-token', 'label-md');
+          statusTag.className = item.checked
+            ? 'font-label text-label-md text-light-secondary'
+            : 'font-label text-label-md text-light-on-surface-variant';
+          statusTag.textContent = item.checked ? '已帶' : '未確認';
+
+          label.appendChild(left);
+          label.appendChild(statusTag);
+          spotlightChecklist.appendChild(label);
+        });
+      }
+
+      function renderLocationsList() {
+        const filtered = locations.filter((loc) => {
+          if (activeFilter === 'gps') return loc.gpsActive;
+          if (activeFilter === 'frequent') return loc.frequent;
+          return true;
+        });
+
+        locationCountLabel.textContent = `${filtered.length} 個地點`;
+        locationsList.innerHTML = '';
+
+        filtered.forEach((loc) => {
+          const done = loc.items.filter((i) => i.checked).length;
+          const total = loc.items.length;
+          const isFocused = loc.id === activeLocationId;
+
+          const card = document.createElement('div');
+          card.setAttribute('role', 'button');
+          card.setAttribute('tabindex', '0');
+          card.setAttribute('data-component-id', 'card-interactive-2');
+          card.setAttribute('data-component-type', 'card');
+          card.setAttribute('data-component-variant', 'interactive');
+          card.className = isFocused
+            ? 'bg-light-surface-container-lowest border-2 border-light-primary rounded p-gutter-lg flex flex-col gap-gutter-sm cursor-pointer transition-colors duration-state-change ease-state-change'
+            : 'bg-light-surface-container-lowest border border-light-outline-variant rounded p-gutter-lg flex flex-col gap-gutter-sm hover:border-light-primary cursor-pointer transition-colors duration-state-change ease-state-change';
+
+          const header = document.createElement('header');
+          header.className = 'flex items-center justify-between gap-gutter-sm';
+
+          const titleWrap = document.createElement('div');
+          titleWrap.className = 'flex items-center gap-gutter-sm';
+
+          const icon = document.createElement('span');
+          icon.className = 'material-symbols-outlined text-title-md text-light-primary';
+          icon.setAttribute('aria-hidden', 'true');
+          icon.textContent = loc.icon;
+
+          const title = document.createElement('h3');
+          title.className = 'font-title text-title-md text-light-on-surface';
+          title.setAttribute('data-design-text-token', 'title-md');
+          title.textContent = loc.name;
+
+          titleWrap.appendChild(icon);
+          titleWrap.appendChild(title);
+
+          if (loc.isCurrentGps) {
+            const dot = document.createElement('span');
+            dot.className = 'px-gutter-sm py-gutter-xs rounded-full bg-light-surface-variant text-light-on-surface-variant font-label text-label-md';
+            dot.setAttribute('data-design-text-token', 'label-md');
+            dot.textContent = '目前所在';
+            titleWrap.appendChild(dot);
+          }
+
+          const countBadge = document.createElement('span');
+          countBadge.className = done === total && total > 0
+            ? 'font-mono text-mono-sm text-light-secondary tabular-nums font-bold'
+            : 'font-mono text-mono-sm text-light-on-surface-variant tabular-nums';
+          countBadge.setAttribute('data-design-text-token', 'mono-sm');
+          countBadge.textContent = `${done}/${total}`;
+
+          header.appendChild(titleWrap);
+          header.appendChild(countBadge);
+
+          const body = document.createElement('div');
+          body.className = 'flex items-center justify-between gap-gutter-sm';
+
+          const summary = document.createElement('p');
+          summary.className = 'font-body text-body-sm text-light-on-surface-variant';
+          summary.setAttribute('data-design-text-token', 'body-sm');
+          summary.textContent = loc.items.map((i) => i.name).join('、');
+
+          const triggerPill = document.createElement('span');
+          triggerPill.className = 'font-label text-label-md text-light-on-secondary-container bg-light-secondary-container px-gutter-sm py-gutter-xs rounded-full whitespace-nowrap shrink-0';
+          triggerPill.setAttribute('data-design-text-token', 'label-md');
+          triggerPill.textContent = loc.trigger;
+
+          body.appendChild(summary);
+          body.appendChild(triggerPill);
+
+          card.appendChild(header);
+          card.appendChild(body);
+
+          const selectLocation = () => {
+            activeLocationId = loc.id;
+            renderAll();
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+          };
+          card.addEventListener('click', selectLocation);
+          card.addEventListener('keydown', (e) => {
+            if (e.key === 'Enter' || e.key === ' ') {
+              e.preventDefault();
+              selectLocation();
+            }
+          });
+
+          locationsList.appendChild(card);
+        });
+      }
+
+      function renderAll() {
+        renderQuickSwitcher();
+        renderSpotlight();
+        renderLocationsList();
+      }
+
+      // Filter chips
+      document.querySelectorAll('.filter-chip').forEach((chip) => {
+        chip.addEventListener('click', () => {
+          activeFilter = chip.getAttribute('data-filter');
+          document.querySelectorAll('.filter-chip').forEach((c) => {
+            const isActive = c.getAttribute('data-filter') === activeFilter;
+            c.setAttribute('aria-pressed', isActive ? 'true' : 'false');
+            c.className = isActive
+              ? 'filter-chip inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-primary text-light-on-primary transition-colors duration-state-change ease-state-change'
+              : 'filter-chip inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-lowest text-light-on-surface-variant border border-light-outline-variant hover:bg-light-surface-container transition-colors duration-state-change ease-state-change';
+          });
+          renderLocationsList();
+        });
+      });
+
+      // Toggle trigger mode on spotlight card
+      const triggerCycle = ['到達提醒', '出門前提醒', '雙重提醒'];
+      spotlightTriggerBtn.addEventListener('click', () => {
+        const loc = locations.find((l) => l.id === activeLocationId);
+        if (!loc) return;
+        const idx = triggerCycle.indexOf(loc.trigger);
+        loc.trigger = triggerCycle[(idx + 1) % triggerCycle.length];
+        renderSpotlight();
+        renderLocationsList();
+      });
+
+      // Quick add item
+      quickAddForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const val = quickAddInput.value.trim();
+        if (!val) return;
+        const loc = locations.find((l) => l.id === activeLocationId);
+        if (!loc) return;
+        loc.items.push({ id: 'item_' + Date.now(), name: val, checked: false });
+        quickAddInput.value = '';
+        renderSpotlight();
+        renderLocationsList();
+      });
+
+      // Simulate GPS refresh
+      gpsRefreshBtn.addEventListener('click', () => {
+        gpsStatusText.textContent = '重新定位中...';
+        setTimeout(() => {
+          const current = locations.find((l) => l.isCurrentGps);
+          if (current) {
+            activeLocationId = current.id;
+          }
+          gpsStatusText.textContent = '已同步 GPS 定位';
+          renderAll();
+        }, 350);
+      });
+
+      // Modal controls
+      function openModal() { modal.classList.remove('hidden'); }
+      function closeModal() { modal.classList.add('hidden'); }
+      openModalBtn.addEventListener('click', openModal);
+      closeModalBtn.addEventListener('click', closeModal);
+      cancelModalBtn.addEventListener('click', closeModal);
+      modal.addEventListener('click', (e) => {
+        if (e.target === modal) closeModal();
+      });
+
+      addLocationForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const name = document.getElementById('new-loc-name').value.trim();
+        const trigger = document.getElementById('new-loc-trigger').value;
+        const rawItems = document.getElementById('new-loc-items').value.trim();
+        if (!name || !rawItems) return;
+
+        const parsedItems = rawItems
+          .split(/[、,，\n]+/)
+          .map((s) => s.trim())
+          .filter(Boolean)
+          .map((itemName, idx) => ({ id: 'custom_' + Date.now() + '_' + idx, name: itemName, checked: false }));
+
+        const newLoc = {
+          id: 'loc_' + Date.now(),
+          name,
+          icon: 'place',
+          gpsActive: trigger !== '出門前提醒',
+          isCurrentGps: false,
+          frequent: true,
+          distance: '已儲存座標',
+          trigger,
+          items: parsedItems
+        };
+
+        locations.unshift(newLoc);
+        activeLocationId = newLoc.id;
+        addLocationForm.reset();
+        closeModal();
+        renderAll();
+      });
+
+      const navTabLocations = document.getElementById('nav-tab-locations');
+      const navTabMemos = document.getElementById('nav-tab-memos');
+      const tabPanelLocations = document.getElementById('tab-panel-locations');
+      const tabPanelMemos = document.getElementById('tab-panel-memos');
+
+      function switchMainTab(tab) {
+        const isLocations = tab === 'locations';
+        tabPanelLocations.classList.toggle('hidden', !isLocations);
+        tabPanelLocations.classList.toggle('flex', isLocations);
+        tabPanelMemos.classList.toggle('hidden', isLocations);
+        tabPanelMemos.classList.toggle('flex', !isLocations);
+
+        navTabLocations.setAttribute('aria-current', isLocations ? 'page' : 'false');
+        navTabMemos.setAttribute('aria-current', isLocations ? 'false' : 'page');
+
+        navTabLocations.className = isLocations
+          ? 'flex items-center justify-center gap-gutter-xs py-gutter-sm rounded-full bg-light-primary text-light-on-primary font-label text-label-md transition-colors duration-state-change'
+          : 'flex items-center justify-center gap-gutter-xs py-gutter-sm rounded-full bg-light-surface-container-low text-light-on-surface-variant hover:bg-light-surface-container font-label text-label-md transition-colors duration-state-change';
+
+        navTabMemos.className = !isLocations
+          ? 'flex items-center justify-center gap-gutter-xs py-gutter-sm rounded-full bg-light-primary text-light-on-primary font-label text-label-md transition-colors duration-state-change'
+          : 'flex items-center justify-center gap-gutter-xs py-gutter-sm rounded-full bg-light-surface-container-low text-light-on-surface-variant hover:bg-light-surface-container font-label text-label-md transition-colors duration-state-change';
+      }
+
+      navTabLocations.addEventListener('click', () => switchMainTab('locations'));
+      navTabMemos.addEventListener('click', () => switchMainTab('memos'));
+
+      renderAll();
+    })();
+  </script>
+
+
+</body></html>

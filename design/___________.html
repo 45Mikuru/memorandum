@@ -1,0 +1,366 @@
+<!DOCTYPE html><html lang="zh-Hant"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>到達通知與鎖定畫面預覽 — 隨行清單 CarryOn</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="1646956841435f14===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'light-primary': '#903F00',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#B45309',
+        'light-on-primary-container': '#FFF1EB',
+        'light-secondary': '#006A63',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#99EFE5',
+        'light-on-secondary-container': '#006F67',
+        'light-tertiary': '#005998',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#0072C0',
+        'light-on-tertiary-container': '#EEF3FF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FBF9F3',
+        'light-on-background': '#1B1C19',
+        'light-surface': '#FBF9F3',
+        'light-surface-dim': '#DBDAD4',
+        'light-surface-bright': '#FBF9F3',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F5F3EE',
+        'light-surface-container': '#F0EEE8',
+        'light-surface-container-high': '#EAE8E2',
+        'light-surface-container-highest': '#E4E2DD',
+        'light-on-surface': '#1B1C19',
+        'light-surface-variant': '#FADDCE',
+        'light-on-surface-variant': '#564338',
+        'light-outline': '#897267',
+        'light-outline-variant': '#DDC1B3',
+        'light-inverse-surface': '#30312D',
+        'light-inverse-on-surface': '#F2F1EB',
+        'light-inverse-primary': '#FFB68E',
+        'dark-primary': '#FFB68E',
+        'dark-on-primary': '#532200',
+        'dark-primary-container': '#B45309',
+        'dark-on-primary-container': '#FFF1EB',
+        'dark-secondary': '#80D5CB',
+        'dark-on-secondary': '#003733',
+        'dark-secondary-container': '#007068',
+        'dark-on-secondary-container': '#9AF0E5',
+        'dark-tertiary': '#9FCAFF',
+        'dark-on-tertiary': '#003259',
+        'dark-tertiary-container': '#0072C0',
+        'dark-on-tertiary-container': '#EEF3FF',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#131411',
+        'dark-on-background': '#E4E2DD',
+        'dark-surface': '#131411',
+        'dark-surface-dim': '#131411',
+        'dark-surface-bright': '#393936',
+        'dark-surface-container-lowest': '#0E0F0B',
+        'dark-surface-container-low': '#1B1C19',
+        'dark-surface-container': '#1F201C',
+        'dark-surface-container-high': '#2A2A27',
+        'dark-surface-container-highest': '#343531',
+        'dark-on-surface': '#E4E2DD',
+        'dark-surface-variant': '#564338',
+        'dark-on-surface-variant': '#DDC1B3',
+        'dark-outline': '#A48C7F',
+        'dark-outline-variant': '#564338',
+        'dark-inverse-surface': '#E4E2DD',
+        'dark-inverse-on-surface': '#30312D',
+        'dark-inverse-primary': '#9B4500',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '28px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Outfit"', 'sans-serif'],
+        'headline': ['"Noto Sans TC"', 'sans-serif'],
+        'title': ['"Noto Sans TC"', 'sans-serif'],
+        'body': ['"Noto Sans TC"', 'sans-serif'],
+        'label': ['"Noto Sans TC"', 'sans-serif'],
+        'mono': ['"Space Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '19px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;600;700&amp;family=Outfit:wght@600;700&amp;family=Space+Mono:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+  </style>
+</head>
+<body class="bg-dark-surface text-dark-on-surface font-body antialiased">
+  <div class="min-h-screen max-w-md mx-auto bg-dark-surface flex flex-col justify-between px-page-margin py-gutter-lg gap-gutter-xl">
+
+    <!-- Top Preview Mode Switcher + Lock Screen Clock -->
+    <div class="flex flex-col gap-gutter-xl">
+      <div class="flex items-center justify-between gap-gutter-sm bg-dark-surface-container-low border border-dark-outline-variant rounded-full p-gutter-xs">
+        <button id="mode-arrival-btn" type="button" class="flex-1 py-gutter-xs px-gutter-sm rounded-full bg-dark-primary text-dark-on-primary font-label text-label-md text-center transition-colors duration-state-change">
+          <span data-design-text-token="label-md">到達提醒（學校）</span>
+        </button>
+        <button id="mode-departure-btn" type="button" class="flex-1 py-gutter-xs px-gutter-sm rounded-full text-dark-on-surface-variant hover:text-dark-on-surface font-label text-label-md text-center transition-colors duration-state-change">
+          <span data-design-text-token="label-md">出門前提醒（健身房）</span>
+        </button>
+      </div>
+
+      <!-- Lock Screen Date & Time -->
+      <header class="flex flex-col items-center gap-gutter-xs pt-gutter-sm">
+        <div class="flex items-center gap-gutter-xs text-dark-on-surface-variant">
+          <span class="material-symbols-outlined text-body-md" aria-hidden="true">lock</span>
+          <span class="font-label text-label-md" data-design-text-token="label-md">12 月 9 日 星期三</span>
+        </div>
+        <time id="lock-clock" class="font-display text-display-lg text-dark-on-surface tabular-nums" data-design-text-token="display-lg">08:25</time>
+      </header>
+
+      <!-- Main CarryOn Notification Card -->
+      <main aria-label="地點提醒通知預覽">
+        <article class="bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-md">
+          <!-- Notification App Header -->
+          <div class="flex items-center justify-between gap-gutter-sm">
+            <div class="flex items-center gap-gutter-sm">
+              <div class="w-7 h-7 rounded-sm bg-light-primary text-light-on-primary flex items-center justify-center">
+                <span class="material-symbols-outlined text-body-md" aria-hidden="true">luggage</span>
+              </div>
+              <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">隨行清單</span>
+            </div>
+            <span id="notif-time-meta" class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">剛剛 · GPS 距 12m</span>
+          </div>
+
+          <!-- Notification Headline -->
+          <div class="flex flex-col gap-gutter-xs">
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <h1 id="notif-title" class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">已抵達「學校」</h1>
+              <span id="notif-count-pill" class="px-gutter-sm py-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container font-mono text-mono-sm tabular-nums" data-design-text-token="mono-sm">2/3 已備妥</span>
+            </div>
+            <p id="notif-subtitle" class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">請確認以下物品是否都已帶齊，還有 1 項未確認：</p>
+          </div>
+
+          <!-- Interactive Checklist inside Notification -->
+          <div id="notif-checklist" class="flex flex-col gap-gutter-sm">
+            <!-- Populated by JS -->
+          </div>
+
+          <!-- Linked Memo Callout -->
+          <div id="notif-memo-box" class="bg-light-surface-container-low border border-light-outline-variant rounded-sm p-gutter-md flex items-start gap-gutter-sm">
+            <span class="material-symbols-outlined text-title-md text-light-primary shrink-0" aria-hidden="true">sticky_note_2</span>
+            <div class="flex flex-col gap-gutter-xs min-w-0">
+              <span id="notif-memo-title" class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">同步備忘：期中實驗報告與還書</span>
+              <p id="notif-memo-body" class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">下午兩點前要交實驗報告給助教，離開前順便去總圖還兩本書。</p>
+            </div>
+          </div>
+
+          <!-- Quick Notification Actions -->
+          <div class="grid grid-cols-2 gap-gutter-sm pt-gutter-xs">
+            <button id="snooze-btn" type="button" class="py-gutter-sm px-gutter-md rounded-full bg-light-surface-container-low text-light-on-surface border border-light-outline-variant hover:bg-light-surface-container font-label text-label-md text-center transition-colors duration-state-change">
+              <span data-design-text-token="label-md">延後 10 分鐘</span>
+            </button>
+            <button id="mark-all-btn" type="button" class="py-gutter-sm px-gutter-md rounded-full bg-light-primary text-light-on-primary hover:bg-light-primary-container font-label text-label-md text-center transition-colors duration-state-change">
+              <span data-design-text-token="label-md">全部已帶齊</span>
+            </button>
+          </div>
+        </article>
+      </main>
+    </div>
+
+    <!-- Bottom Lock Screen Controls -->
+    <footer class="flex flex-col items-center gap-gutter-md pb-gutter-sm">
+      <div class="w-full flex items-center justify-between px-gutter-md">
+        <button type="button" aria-label="手電筒" class="w-11 h-11 rounded-full bg-dark-surface-container-high text-dark-on-surface flex items-center justify-center">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">flashlight_on</span>
+        </button>
+        <a id="lock-hint-text" href="../locations-overview/LocationsOverview.html" class="font-label text-label-md text-dark-on-surface-variant hover:text-dark-on-surface underline" data-design-text-token="label-md">開啟隨行清單</a>
+        <button type="button" aria-label="相機" class="w-11 h-11 rounded-full bg-dark-surface-container-high text-dark-on-surface flex items-center justify-center">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">photo_camera</span>
+        </button>
+      </div>
+      <div class="w-32 h-1 rounded-full bg-dark-on-surface-variant"></div>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      const scenarios = {
+        arrival: {
+          clock: '08:25',
+          timeMeta: '剛剛 · GPS 距 12m',
+          title: '已抵達「學校」',
+          memoTitle: '同步備忘：期中實驗報告與還書',
+          memoBody: '下午兩點前要交實驗報告給助教，離開前順便去總圖還兩本書。',
+          items: [
+            { name: '課本', checked: true },
+            { name: '筆記本', checked: true },
+            { name: '學生證', checked: false }
+          ]
+        },
+        departure: {
+          clock: '18:40',
+          timeMeta: '出門前提醒 · 距 1.4km',
+          title: '準備前往「健身房」',
+          memoTitle: '同步備忘：運動後補充乳清',
+          memoBody: '記得檢查置物櫃鑰匙，練完順路買無糖豆漿。',
+          items: [
+            { name: '運動服', checked: false },
+            { name: '水壺', checked: true },
+            { name: '毛巾', checked: false }
+          ]
+        }
+      };
+
+      let currentMode = 'arrival';
+
+      const modeArrivalBtn = document.getElementById('mode-arrival-btn');
+      const modeDepartureBtn = document.getElementById('mode-departure-btn');
+      const lockClock = document.getElementById('lock-clock');
+      const notifTimeMeta = document.getElementById('notif-time-meta');
+      const notifTitle = document.getElementById('notif-title');
+      const notifCountPill = document.getElementById('notif-count-pill');
+      const notifSubtitle = document.getElementById('notif-subtitle');
+      const notifChecklist = document.getElementById('notif-checklist');
+      const notifMemoTitle = document.getElementById('notif-memo-title');
+      const notifMemoBody = document.getElementById('notif-memo-body');
+      const markAllBtn = document.getElementById('mark-all-btn');
+      const snoozeBtn = document.getElementById('snooze-btn');
+      const lockHintText = document.getElementById('lock-hint-text');
+
+      function render() {
+        const data = scenarios[currentMode];
+        lockClock.textContent = data.clock;
+        notifTimeMeta.textContent = data.timeMeta;
+        notifTitle.textContent = data.title;
+        notifMemoTitle.textContent = data.memoTitle;
+        notifMemoBody.textContent = data.memoBody;
+
+        const done = data.items.filter((i) => i.checked).length;
+        const total = data.items.length;
+        const remaining = total - done;
+
+        notifCountPill.textContent = `${done}/${total} 已備妥`;
+        notifSubtitle.textContent = remaining === 0
+          ? '太棒了！這個地點需要的物品已全部帶齊。'
+          : `請確認以下物品是否都已帶齊，還有 ${remaining} 項未確認：`;
+
+        notifChecklist.innerHTML = '';
+        data.items.forEach((item) => {
+          const label = document.createElement('label');
+          label.className = 'flex items-center justify-between gap-gutter-sm px-gutter-md py-gutter-sm rounded-sm bg-light-surface-container-low cursor-pointer select-none';
+
+          const left = document.createElement('div');
+          left.className = 'flex items-center gap-gutter-sm';
+
+          const cb = document.createElement('input');
+          cb.type = 'checkbox';
+          cb.checked = item.checked;
+          cb.className = 'w-4 h-4 rounded-sm border-light-outline text-light-secondary focus:ring-light-secondary';
+          cb.addEventListener('change', () => {
+            item.checked = cb.checked;
+            render();
+          });
+
+          const text = document.createElement('span');
+          text.setAttribute('data-design-text-token', 'body-md');
+          text.className = item.checked
+            ? 'font-body text-body-md text-light-on-surface-variant line-through'
+            : 'font-body text-body-md text-light-on-surface';
+          text.textContent = item.name;
+
+          left.appendChild(cb);
+          left.appendChild(text);
+
+          const tag = document.createElement('span');
+          tag.setAttribute('data-design-text-token', 'label-md');
+          tag.className = item.checked
+            ? 'font-label text-label-md text-light-secondary'
+            : 'font-label text-label-md text-light-on-surface-variant';
+          tag.textContent = item.checked ? '已帶' : '未確認';
+
+          label.appendChild(left);
+          label.appendChild(tag);
+          notifChecklist.appendChild(label);
+        });
+      }
+
+      modeArrivalBtn.addEventListener('click', () => {
+        currentMode = 'arrival';
+        modeArrivalBtn.className = 'flex-1 py-gutter-xs px-gutter-sm rounded-full bg-dark-primary text-dark-on-primary font-label text-label-md text-center transition-colors duration-state-change';
+        modeDepartureBtn.className = 'flex-1 py-gutter-xs px-gutter-sm rounded-full text-dark-on-surface-variant hover:text-dark-on-surface font-label text-label-md text-center transition-colors duration-state-change';
+        render();
+      });
+
+      modeDepartureBtn.addEventListener('click', () => {
+        currentMode = 'departure';
+        modeDepartureBtn.className = 'flex-1 py-gutter-xs px-gutter-sm rounded-full bg-dark-primary text-dark-on-primary font-label text-label-md text-center transition-colors duration-state-change';
+        modeArrivalBtn.className = 'flex-1 py-gutter-xs px-gutter-sm rounded-full text-dark-on-surface-variant hover:text-dark-on-surface font-label text-label-md text-center transition-colors duration-state-change';
+        render();
+      });
+
+      markAllBtn.addEventListener('click', () => {
+        scenarios[currentMode].items.forEach((i) => { i.checked = true; });
+        render();
+      });
+
+      snoozeBtn.addEventListener('click', () => {
+        lockHintText.textContent = '已延後，10 分鐘後再次提醒';
+      });
+
+      render();
+    })();
+  </script>
+
+
+</body></html>
