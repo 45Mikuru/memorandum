@@ -1,8 +1,66 @@
+# Dependencies（套件相依）
 node_modules/
-build/
+.pnp
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/versions
+
+# Build outputs（建置輸出）
 dist/
+dist-ssr/
+build/
+out/
+.vite/
 coverage/
-.DS_Store
-*.log
-.env*
+*.tsbuildinfo
+
+# Environment variables & secrets（環境變數與隱私機密檔）
+.env
+.env.*
 !.env.example
+*.pem
+*.key
+*.crt
+*.pfx
+*.p12
+secrets/
+
+# Logs & caches（日誌與快取）
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+.npm/
+.cache/
+.eslintcache
+
+# Temporary files（暫存檔）
+tmp/
+temp/
+*.tmp
+*.bak
+*.swp
+*.swo
+*~
+
+# IDE & editor settings（編輯器設定）
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.local
+
+# OS generated files（作業系統自動產生檔）
+.DS_Store
+._*
+Thumbs.db
+ehthumbs.db
+Desktop.ini
